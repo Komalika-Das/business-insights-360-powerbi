@@ -105,6 +105,8 @@ The analysis is based on a combination of SQL databases and Excel files provided
 
 The Power BI dashboard provides a centralized and interactive view of AtliQ Hardware’s business performance across multiple functional areas. It enables stakeholders to monitor KPIs, analyze trends, identify operational bottlenecks, and support strategic decision-making through dynamic visualizations and drill-through analysis.
 
+🔗 **Interactive Power BI Dashboard:** [Click here to view](https://app.powerbi.com/view?r=eyJrIjoiMWEwN2E0ZjItZjM5Zi00YmM1LWI1YWUtYzhiZDNhM2RhNzEwIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=d76ae7311b87b0988433)
+
 - **Finance View** – P&L analysis, profitability trends, and expense breakdown
 ![Buiness_Insights 360](images/Finance%20View.png)
 
@@ -119,8 +121,6 @@ The Power BI dashboard provides a centralized and interactive view of AtliQ Hard
 
 - **Executive View** – High-level KPI summary for leadership decision-making
 ![Buiness_Insights 360](images/Executive%20View.png)
-
-🔗 **Interactive Power BI Dashboard:** [Click here to view](https://app.powerbi.com/view?r=eyJrIjoiMWEwN2E0ZjItZjM5Zi00YmM1LWI1YWUtYzhiZDNhM2RhNzEwIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=d76ae7311b87b0988433)
 
 ---
 <h2><a class="anchor" id="final-recommendations"></a>Recommendations</h2>
